@@ -45,13 +45,6 @@ This platform connects people with the joy of hands-on creation and fosters mean
     - Resource descriptions
   - Utilize powerful search filters to refine search results and find the most relevant information.
 
-## Wiki Pages
-
-- [API Documentation](https://github.com/AmroSousOrg/test-wikis/wiki/API-Documentation): Explore the API endpoints and usage documentation.
-- [Installation](installation.md): Get started with setting up the Communi-craft API on your local machine.
-- [Developer Guide](developer-guide.md): Learn about the Repo and how to contribute to the Communi-craft API project.
-- [Tools and Technologies Used](tools-and-technologies-used.md): Explore the tools and technologies used in the development of the Communi-craft API.
-
 ## Additional Resources
 
 - [GitHub Repository](https://github.com/AmroSousOrg/communi-craft): View the source code of the Communi-craft API on GitHub.
