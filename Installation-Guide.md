@@ -1,4 +1,3 @@
-# Installation Guide
 
 ### **_Prerequisites_**:  
 * Git (optional)
