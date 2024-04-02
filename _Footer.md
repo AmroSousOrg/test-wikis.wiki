@@ -1,8 +1,6 @@
 ---
-### Footer
 
-- [Home](home.md)
+- [Home](Home.md)
 - [About](about.md)
-- [Contact Us](contact.md)
 
-Copyright © 2024 Your Project. All rights reserved.
+Copyright © 2024 CommuniCraft. All rights reserved.
